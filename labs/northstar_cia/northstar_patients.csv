@@ -1,0 +1,4 @@
+PatientID,FullName,Diagnosis,LabStatus
+NS-1001,Amina Bello,Routine Checkup,Normal
+NS-1002,Chinedu Okafor,Lipid Panel,Pending
+NS-1003,Tunde Adeyemi,HbA1c Follow-up,Cleared
